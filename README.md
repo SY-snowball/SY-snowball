@@ -1,6 +1,7 @@
 - 👋 Hi, I’m Siyu, 🇩🇰  :)
-- 👀 I’m interested in AI and microbiome
-- 🌱 I’m currently applying AI in the microbiome field
+- 👀 I’m interested in AI
+- 🌱 I’m currently applying AI in the life science field
+- My previous username is "KU-CBMR"
 
 
 <!---
